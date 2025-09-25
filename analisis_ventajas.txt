@@ -1,0 +1,22 @@
+Análisis: Ventajas y desventajas del enfoque Top-Down con stubs
+
+Objetivo:
+El enfoque Top-Down permite validar el flujo principal del sistema desde el inicio, utilizando stubs
+para simular componentes inferiores no implementados. Esto facilita verificar requisitos de alto nivel
+y la experiencia de usuario sin esperar a que todos los módulos estén terminados.
+
+Ventajas:
+- Valida el comportamiento desde la perspectiva del usuario o del requisito principal.
+- Permite detectar problemas de diseño de alto nivel tempranamente.
+- Reduce la necesidad de infraestructura real (BD, servicios externos) durante las pruebas iniciales.
+- Facilita la comunicación con stakeholders al mostrar un flujo funcional aunque parcial.
+
+Desventajas:
+- Las partes "bajo" del sistema quedan sin probar hasta etapas posteriores.
+- Requiere la creación y mantenimiento de stubs, lo que puede aumentar la carga de trabajo si hay muchos módulos.
+- Posible falsa sensación de seguridad si los stubs no representan con fidelidad los comportamientos reales.
+
+Conclusión:
+El uso de Top-Down con stubs es recomendable cuando se necesita validar el flujo principal y la lógica de
+interacción de alto nivel cuanto antes. Para una estrategia de pruebas completa, conviene combinar Top-Down
+con pruebas unitarias y tests Bottom-Up posteriores, asegurando cobertura y robustez en todos los niveles.
